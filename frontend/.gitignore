@@ -22,3 +22,19 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Secrets
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Python testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db

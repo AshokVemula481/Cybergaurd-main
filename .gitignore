@@ -24,3 +24,5 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
+# Copied frontend dependencies
+frontend/node_modules copy/
